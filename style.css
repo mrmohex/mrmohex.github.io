@@ -442,9 +442,44 @@ a{ color: var(--green); }
 /* Writeups */
 .writeup-grid{
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  /* fixed max width so a single card doesn't stretch across the whole section */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 340px));
+  justify-content: center;
   gap: var(--gap);
 }
+.writeup-card{
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+.writeup-card:focus-visible{
+  outline: 1px solid var(--green);
+  outline-offset: 3px;
+}
+
+/* machine image */
+.writeup-thumb{
+  position: relative;
+  aspect-ratio: 16 / 10;   /* use 1 / 1 if your machine images are square */
+  overflow: hidden;
+  background: var(--bg-panel-alt);
+  border-bottom: 1px solid var(--line);
+}
+.writeup-thumb img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(.85) brightness(.9);
+  transition: filter .3s ease, transform .4s ease;
+}
+.writeup-card:hover .writeup-thumb img,
+.writeup-card:focus-visible .writeup-thumb img{
+  filter: saturate(1) brightness(1);
+  transform: scale(1.04);
+}
+
 .writeup-card .tags{
   margin-top: 14px;
   display: flex;
@@ -476,10 +511,83 @@ a{ color: var(--green); }
   border-bottom: 1px dashed var(--green-dim);
   transition: color .25s ease, border-color .25s ease;
 }
-.writeup-link:hover, .writeup-link:focus-visible{
+.writeup-card:hover .writeup-link,
+.writeup-card:focus-visible .writeup-link{
   color: var(--green-soft);
   border-color: var(--green-soft);
-  outline: none;
+}
+
+/* ============================================================
+   Notion Notes
+   ============================================================ */
+.notion-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--gap);
+}
+
+.notion-card{
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.notion-thumb{
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--bg-panel-alt);
+  border-bottom: 1px solid var(--line);
+}
+
+.notion-thumb img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(.85) brightness(.9);
+  transition: filter .3s ease, transform .4s ease;
+}
+
+.notion-card:hover .notion-thumb img{
+  filter: saturate(1) brightness(1);
+  transform: scale(1.04);
+}
+
+.notion-overlay{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--green);
+  background: rgba(6,9,7,.75);
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+
+.notion-card:hover .notion-overlay,
+.notion-card:focus-visible .notion-overlay{
+  opacity: 1;
+}
+
+.notion-caption{
+  padding: 14px 16px;
+  font-size: clamp(12.5px, 1.6vw, 14px);
+}
+
+.notion-caption .prompt{ color: var(--green); font-weight: 700; margin-right: 6px; }
+.notion-caption .out{ color: var(--text); }
+
+.notion-card:focus-visible{
+  outline: 1px solid var(--green);
+  outline-offset: 3px;
 }
 
 /* Contact */
