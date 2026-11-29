@@ -322,21 +322,48 @@ a{ color: var(--green); }
 /* ============================================================
    Generic terminal section (Projects / CV / Contact)
    ============================================================ */
+/* Each section is a full-width band; the content stays in a 1100px column. */
 .terminal-section{
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 56px var(--gap);
+  position: relative;
+  padding: clamp(56px, 8vw, 96px)
+           max(var(--gap), calc((100% - 1100px) / 2 + var(--gap)));
   border-top: 1px solid var(--line);
 }
+/* every second section gets a darker band so neighbours never blend together
+   (nth-of-type counts <section> elements: window-grid + hero come first) */
+.terminal-section:nth-of-type(even){
+  background: rgba(2, 4, 4, .72);
+}
+/* the hero already has its own bottom border */
+.hero + .terminal-section{ border-top: 0; }
+
+/* glowing marker where each section starts */
+.terminal-section::before{
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  width: 120px;
+  height: 2px;
+  transform: translateX(-50%);
+  background: var(--green);
+  box-shadow: 0 0 14px 1px var(--green-glow);
+}
+
 .section-eyebrow{
   color: var(--green);
   font-size: 12px;
   letter-spacing: .15em;
   text-transform: uppercase;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   text-align: center;
 }
+/* title with a rule fading out on both sides */
 .section-title{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 3vw, 28px);
   font-family: var(--font-display);
   font-weight: 700;
   text-transform: uppercase;
@@ -344,7 +371,17 @@ a{ color: var(--green); }
   font-size: clamp(22px, 4vw, 34px);
   color: var(--text);
   text-align: center;
-  margin-bottom: 36px;
+  margin-bottom: clamp(32px, 5vw, 48px);
+}
+.section-title::before,
+.section-title::after{
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--green-dim));
+}
+.section-title::after{
+  background: linear-gradient(270deg, transparent, var(--green-dim));
 }
 
 /* Projects */
@@ -404,13 +441,20 @@ a{ color: var(--green); }
 
 /* CV PDF embed */
 .cv-pdf-block{
-  max-width: 100%;
-  margin: 44px auto 0;
-  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  max-width: 780px;               /* same width as the timeline above */
+  margin: 48px auto 0;
+  padding: 16px 20px;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
 }
 .cv-pdf-label{
-  text-align: left;
-  margin-bottom: 10px;
+  flex: 1 1 220px;
+  margin: 0;
   font-size: clamp(13px, 1.8vw, 15px);
 }
 .cv-pdf-label .prompt{ color: var(--green); font-weight: 700; margin-right: 6px; }
@@ -432,7 +476,6 @@ a{ color: var(--green); }
 }
 .cv-download-btn{
   display: inline-block;
-  margin-top: 18px;
   text-decoration: none;
 }
 @media (max-width: 640px){
@@ -673,8 +716,10 @@ footer{
   text-align: center;
   color: var(--text-faint);
   font-size: 12px;
-  padding: 20px var(--gap) 40px;
+  padding: 24px var(--gap) 32px;
   letter-spacing: .04em;
+  border-top: 1px solid var(--line);
+  background: var(--bg-panel-alt);
 }
 
 /* ============================================================
