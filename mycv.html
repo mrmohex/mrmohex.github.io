@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Essam Ibrahim | Cybersecurity CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3eeec;--panel:#fff;--text:#1d1516;--muted:#5f504e;--red:#c4122a;--ok:#0b7d3e;--warn:#8f5200;--border:#ddd0cd;--chip:#f7f1ef;--glow:rgba(196,18,42,.12);--grid:rgba(60,30,30,.06);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0708;--panel:#130d0f;--text:#efe6e3;--muted:#ab9a97;--red:#ff4157;--ok:#3dff8a;--warn:#ffb020;--border:#2d1d20;--chip:#1a1114;--glow:rgba(255,65,87,.18);--grid:rgba(255,255,255,.045);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0708;--panel:#130d0f;--text:#efe6e3;--muted:#ab9a97;--red:#ff4157;--ok:#3dff8a;--warn:#ffb020;--border:#2d1d20;--chip:#1a1114;--glow:rgba(255,65,87,.18);--grid:rgba(255,255,255,.045);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(820px 440px at 12% -60px,var(--glow),transparent 70%),linear-gradient(var(--grid) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/44px 44px;-webkit-mask-image:linear-gradient(#000 0,#000 240px,transparent 720px);mask-image:linear-gradient(#000 0,#000 240px,transparent 720px)}
+.wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:36px 20px 72px}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--red)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+p{margin:0;max-width:68ch}
+.hero{position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:44px 38px 36px}
+.hero::before{content:"";position:absolute;left:0;top:0;width:120px;height:3px;background:var(--red)}
+.hero::after{content:"";position:absolute;right:-100px;top:-100px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 70%)}
+.hero>*{position:relative;z-index:1}
+.glitch{position:relative;display:block;font:800 clamp(32px,8vw,60px)/1.08 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.03em;margin:0 0 16px;overflow-wrap:anywhere}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;clip-path:inset(0 0 100% 0)}
+.glitch::before{color:var(--red);transform:translateX(3px);animation:g1 6s infinite steps(1)}
+.glitch::after{color:#19c7ff;transform:translateX(-3px);animation:g2 6s infinite steps(1)}
+@keyframes g1{0%,92%,100%{clip-path:inset(0 0 100% 0)}93%{clip-path:inset(8% 0 58% 0)}95%{clip-path:inset(62% 0 8% 0)}}
+@keyframes g2{0%,92%,100%{clip-path:inset(0 0 100% 0)}94%{clip-path:inset(48% 0 24% 0)}96%{clip-path:inset(12% 0 70% 0)}}
+.role{font:600 17px/1.5 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;color:var(--red);margin:0 0 16px}
+.role::before{content:"> ";color:var(--muted)}
+.lead{font-size:19px;line-height:1.6;max-width:60ch}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.contact>*{display:flex;flex-direction:column;line-height:1.35;border:1px solid var(--border);background:var(--chip);border-radius:8px;padding:9px 15px}
+.contact a:hover{color:var(--text);border-color:var(--red)}
+.contact small{font:600 12px/1.5 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;color:var(--red)}
+.contact span,.contact a{font-weight:500}
+section{margin-top:60px}
+h2{display:flex;align-items:center;gap:12px;margin:0 0 22px;font:800 22px/1.2 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+h2::before{content:"";width:5px;height:1.1em;background:var(--red);border-radius:2px;flex:none}
+h2::after{content:"";flex:1;height:1px;background:var(--border)}
+h3{margin:0;font-size:17px;font-weight:600;line-height:1.4}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 16px;color:var(--muted);margin:2px 0 12px}
+.note{margin-top:16px;padding:13px 17px;background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--ok);border-radius:8px;max-width:68ch}
+.note b{font-weight:600}
+ul{list-style:none;margin:0;padding:0}
+li{position:relative;padding-left:20px;margin:8px 0;max-width:68ch}
+li::before{content:"";position:absolute;left:2px;top:.72em;width:7px;height:7px;background:var(--red);border-radius:1px}
+.muted{color:var(--muted)}
+.tl{position:relative;border-left:2px solid var(--border);padding-left:26px;margin-left:6px}
+.tl::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px var(--bg)}
+.skills{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:2px 26px}
+.sk{display:grid;grid-template-columns:230px 1fr;gap:8px 28px;padding:22px 0;border-top:1px solid var(--border)}
+.sk:first-child{border-top:0}
+.sk p{color:var(--muted);font-size:14.5px;line-height:1.5;margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.chip{display:inline-block;border:1px solid var(--border);background:var(--chip);border-radius:6px;padding:1px 11px;font:500 13px/1.8 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;font-style:normal}
+.badge{display:inline-block;border:1px solid var(--ok);color:var(--ok);border-radius:999px;padding:0 11px;font-size:13px;font-weight:500}
+.badge::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ok);margin-right:7px;vertical-align:1px}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.paths li{display:flex;flex-direction:column;margin:0;padding:22px;max-width:none;background:var(--panel);border:1px solid var(--border);border-radius:12px}
+.paths li::before{display:none}
+.paths .badge{order:-1;align-self:flex-start;margin:0 0 14px}
+.paths p{margin-top:8px;font-size:14.5px;color:var(--muted);line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .item{background:var(--panel);border:1px solid var(--border);border-top:3px solid var(--red);border-radius:12px;padding:24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.two+.two{margin-top:18px}
+.two>div{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:26px 28px}
+.two h2{font-size:19px;margin-bottom:18px}
+.foot{margin-top:56px;color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:760px){
+.wrap{padding:20px 14px 56px}
+.hero{padding:32px 22px 28px}
+.skills{padding:2px 18px}
+.sk{grid-template-columns:1fr;padding:18px 0}
+.paths,.grid2,.two{grid-template-columns:1fr}
+.two>div{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){.glitch::before,.glitch::after{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header class="hero">
+  <h1 class="glitch" data-text="Mohamed Essam Ibrahim">Mohamed Essam Ibrahim</h1>
+  <p class="role">Cybersecurity student and aspiring Penetration Tester</p>
+  <p class="lead">I test websites and networks for security weaknesses, with permission, so they can be fixed before real attackers find them.</p>
+  <div class="contact">
+    <a href="mailto:me98essam@gmail.com"><small>Email</small>me98essam@gmail.com</a>
+    <a href="tel:+201017155028"><small>Phone</small>+20 101 715 5028</a>
+    <div><small>Location</small><span>Cairo, Egypt</span></div>
+  </div>
+</header>
+
+<section>
+  <h2>About me</h2>
+  <p>I am a Computer Science student specializing in Cybersecurity, with hands-on experience in Penetration Testing and Offensive Security. I am working through structured learning paths on Hack The Box and PortSwigger Academy, building practical skills in network enumeration, web application security testing, and vulnerability assessment.</p>
+  <p style="margin-top:12px">I work comfortably in Linux, use reconnaissance techniques, and automate security tasks. My goal is a professional career in Penetration Testing and Red Teaming.</p>
+  <div class="note"><b>In plain words:</b> Penetration Testing is ethical hacking. Companies hire testers to try to break into their systems in a controlled way, so the weak spots get fixed. Red Teaming goes one step further and imitates a real attacker.</div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="item tl">
+    <h3>Offensive Technical Member (Web PenTest Specialized)</h3>
+    <div class="meta"><span>ERU Cybersecurity Club</span><span>2026 – Present</span></div>
+    <ul>
+      <li>Lead hands-on sessions on testing websites for security flaws (Web Application Penetration Testing)</li>
+      <li>Teach how common website attacks work, including XSS, SQLi, and CSRF</li>
+      <li>Guide students through practical labs using tools like Burp Suite</li>
+      <li>Mentor junior members and support their learning path in cybersecurity</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="sk"><div><h3>Security testing</h3><p>Finding and checking weaknesses in websites and networks</p></div><div class="chips"><i class="chip">Web App Testing (OWASP Top 10)</i><i class="chip">Network Pentesting</i><i class="chip">Enumeration</i><i class="chip">Exploitation</i><i class="chip">Post-Exploitation</i></div></div>
+    <div class="sk"><div><h3>Security tools</h3><p>Software used to scan, test, and analyze systems</p></div><div class="chips"><i class="chip">Nmap</i><i class="chip">Burp Suite</i><i class="chip">Metasploit</i><i class="chip">Wireshark</i><i class="chip">Nessus</i><i class="chip">Acunetix</i><i class="chip">SQLmap</i><i class="chip">FFUF</i><i class="chip">Hydra</i></div></div>
+    <div class="sk"><div><h3>Networks and systems</h3><p>How computers communicate and how to keep them safe</p></div><div class="chips"><i class="chip">TCP/IP</i><i class="chip">Firewalls</i><i class="chip">Linux Administration (Bash)</i><i class="chip">Windows Hardening</i></div></div>
+    <div class="sk"><div><h3>Cryptography</h3><p>Protecting information with codes and scrambling</p></div><div class="chips"><i class="chip">AES</i><i class="chip">DES</i><i class="chip">Hashing (MD5, SHA-1/512)</i><i class="chip">Encoding (Base64, URL)</i></div></div>
+    <div class="sk"><div><h3>Programming</h3><p>Languages used to build tools and automate work</p></div><div class="chips"><i class="chip">Python</i><i class="chip">C++</i><i class="chip">Java</i><i class="chip">SQL</i><i class="chip">Bash</i></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Currently learning</h2>
+  <ul class="paths">
+    <li><h3>Hack The Box Academy: Penetration Tester Path (CPTS)</h3><span class="badge">In progress</span><p>Practical ethical-hacking training on a platform with real lab environments.</p></li>
+    <li><h3>Hack The Box Academy: Wifi Penetration Tester Path (CWPE)</h3><span class="badge">In progress</span><p>Hands-on training in testing the security of wireless networks.</p></li>
+    <li><h3>PortSwigger Web Security Learning Path</h3><span class="badge">In progress</span><p>Web attacks and Burp Suite, from the makers of Burp Suite.</p></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="grid2"><div class="item">
+    <h3>Brute Force Tool</h3>
+    <div class="meta"><span>Built with Python</span></div>
+    <p>A program for authorized security testing and lab environments. It automates testing of login pages, which makes it useful for studying how web logins work and how they are defended.</p>
+    <ul style="margin-top:10px">
+      <li>Handles CSRF tokens and login sessions</li>
+      <li>Supports SOCKS5 proxies and rotates the User-Agent</li>
+      <li>Detects redirects</li>
+      <li>Processes very large wordlists without using much memory</li>
+    </ul>
+  </div>
+  <div class="item">
+    <h3>Library Management System</h3>
+    <div class="meta"><span>Built with Java</span></div>
+    <p>Core library features: managing books, registering users, and borrowing and returning books.</p>
+  </div></div>
+</section>
+
+<section class="two">
+  <div>
+    <h2>Education</h2>
+    <h3>B.Sc. in Computer Science and Artificial Intelligence</h3>
+    <div class="meta"><span>Level 3</span><span>Expected 2027</span></div>
+    <p>The Egyptian Russian University (ERU), Badr City, Egypt</p>
+  </div>
+  <div>
+    <h2>Certifications</h2>
+    <ul>
+      <li>Certified Python <span class="muted">(Huawei)</span></li>
+      <li>Intro to C++ <span class="muted">(SoloLearn)</span></li>
+      <li>Intro to Java <span class="muted">(SoloLearn)</span></li>
+      <li>Ubuntu Linux Essentials <span class="muted">(Mahara-Tech)</span></li>
+      <li>Cloud Foundations <span class="muted">(AWS Academy)</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="two">
+  <div>
+    <h2>Strengths</h2>
+    <div class="chips"><i class="chip">Critical Thinking</i><i class="chip">Problem Solving</i><i class="chip">Fast Learning</i><i class="chip">Team Collaboration</i><i class="chip">Technical Writing</i><i class="chip">Leadership</i></div>
+  </div>
+  <div>
+    <h2>Languages</h2>
+    <ul>
+      <li>Arabic: Native</li>
+      <li>English: Professional Working Proficiency (B2)</li>
+    </ul>
+  </div>
+</section>
+
+<div class="foot">Last updated: September 2026</div>
+
+</main>
+</body>
+</html>
